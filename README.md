@@ -4,12 +4,18 @@ Trace un rectangle sur une page web : Claude ne voit et ne touche que cette zone
 
 > Projet personnel non officiel, sans lien avec Anthropic.
 
+[![Claude Zone en 24 secondes](https://raw.githubusercontent.com/TomGlv/claude-zone/media/promo.gif)](https://github.com/TomGlv/claude-zone/blob/media/promo.mp4)
+
+**[▶ Voir la promo avec le son](https://github.com/TomGlv/claude-zone/blob/media/promo.mp4)** · **[▶ Tuto d'installation (55 s)](https://github.com/TomGlv/claude-zone/blob/media/tuto.mp4)**
+
 ## Prérequis
 - Windows, avec Edge ou Chrome
 - [Node.js](https://nodejs.org) 20 ou plus
 - [Claude Code](https://code.claude.com/docs) installé (`claude.exe`) et connecté à ton compte, avec un abonnement payant. Chaque lancement consomme **ton** quota.
 
 ## Installation
+[![Tuto vidéo : installer Claude Zone](https://raw.githubusercontent.com/TomGlv/claude-zone/media/tuto.png)](https://github.com/TomGlv/claude-zone/blob/media/tuto.mp4)
+
 **[Télécharger ClaudeZone-Setup.cmd](https://github.com/TomGlv/claude-zone/releases/latest/download/ClaudeZone-Setup.cmd)**, puis double-clique dessus.
 
 Ou dans PowerShell : `irm https://raw.githubusercontent.com/TomGlv/claude-zone/main/setup.ps1 | iex`
