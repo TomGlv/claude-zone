@@ -4,7 +4,7 @@ Trace un rectangle sur une page web : Claude ne voit et ne touche que cette zone
 
 > Projet personnel non officiel, sans lien avec Anthropic.
 
-[![Claude Zone en 24 secondes](https://raw.githubusercontent.com/TomGlv/claude-zone/media/promo.gif)](https://github.com/TomGlv/claude-zone/blob/media/promo.mp4)
+[![Claude Zone en 24 secondes](https://raw.githubusercontent.com/TomGlv/claude-zone/media/promo.webp)](https://github.com/TomGlv/claude-zone/blob/media/promo.mp4)
 
 **[▶ Voir la promo avec le son](https://github.com/TomGlv/claude-zone/blob/media/promo.mp4)** · **[▶ Tuto d'installation (55 s)](https://github.com/TomGlv/claude-zone/blob/media/tuto.mp4)**
 
