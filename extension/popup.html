@@ -1,0 +1,8 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><style>
+body{width:250px;margin:0;padding:14px;font:14px system-ui;background:#f4f3ee;color:#1f1e1d}
+button,select{box-sizing:border-box;width:100%;padding:8px;margin:0 0 8px;font:inherit;border:1px solid #8a877f;border-radius:6px;background:#fff;color:inherit;cursor:pointer}#log{max-height:120px;overflow:auto;overflow-wrap:anywhere}
+#pick,#run{background:#a34a2c;border-color:#a34a2c;color:#fff} label{display:block;margin:0 0 8px} p{margin:0 0 10px} #err{color:#b3261e} [hidden]{display:none}
+</style><p id="info"></p><p id="log" role="status" hidden></p><button id="halt" hidden>Arrêter Claude</button><button id="run" hidden>Relancer Claude</button><button id="pick"></button>
+<div id="on" hidden><label><input type="checkbox" id="frame"> Cadre visible sur la page</label>
+<label>Ancrage de la zone<select id="anchor"><option value="page">Suit la page au scroll</option><option value="screen">Fixe à l'écran</option></select></label>
+<button id="stop">Oublier la zone</button></div><p id="err" role="alert"></p><script src="popup.js"></script></html>

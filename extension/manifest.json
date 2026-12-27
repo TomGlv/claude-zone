@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Zone",
+  "version": "2.0.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiXEMI4eh7J/WyZyskHDp1TrYNsN2TVhr0UGmTtBAoiFCrSXFfKEh5EG13M55hzQVnwaD1V4QpsC6R9ZQxxF9jgZx+BL+XpZ1PMge+f+3+Q9BQeMFjRDHvbwWhKLCKISRQTFteEl9MY+i571S1S+pIXZbkY0/Fbc/TAw7ACzg7pkb6u5SltS56TIqzfQZkociowiroMvIH+4wXKFlFw5AP0l6wT6pb9T0Rcs+ixsOtt8Cz8uWJOT3D/81/6AW6X5TfYAMVov62q24bI+IRGenrBzzWW8XPl0FDmjHmxtRTnDBzvcEoFiGLYsYnQ5U3HrL5y9PEEUpnb/GGv4MhTZkoQIDAQAB",
+  "description": "Claude voit et agit uniquement dans un rectangle de la page.",
+  "minimum_chrome_version": "118",
+  "permissions": [
+    "activeTab",
+    "debugger",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8787/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Claude Zone"
+  }
+}
