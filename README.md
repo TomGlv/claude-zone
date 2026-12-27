@@ -10,17 +10,21 @@ Trace un rectangle sur une page web : Claude ne voit et ne touche que cette zone
 - [Claude Code](https://code.claude.com/docs) installé (`claude.exe`) et connecté à ton compte, avec un abonnement payant. Chaque lancement consomme **ton** quota.
 
 ## Installation
-1. Code > Download ZIP, puis décompresse dans un dossier que tu ne déplaceras plus.
-2. Double-clique `installer.cmd`.
-3. Dans `edge://extensions` ou `chrome://extensions` : active le mode développeur, puis charge l'extension décompressée depuis le dossier `extension`.
-4. Ferme toutes les fenêtres du navigateur et rouvre-le avec le raccourci « Edge Claude Zone » ou « Chrome Claude Zone » du bureau.
+**[Télécharger ClaudeZone-Setup.cmd](https://github.com/TomGlv/claude-zone/releases/latest/download/ClaudeZone-Setup.cmd)**, puis double-clique dessus.
+
+Ou dans PowerShell : `irm https://raw.githubusercontent.com/TomGlv/claude-zone/main/setup.ps1 | iex`
+
+- **Edge** : ferme toutes ses fenêtres, puis ouvre « Edge Claude Zone » sur le bureau. L'extension est déjà chargée (icône puzzle pour l'épingler).
+- **Chrome** : il interdit le chargement automatique. Dans `chrome://extensions`, active le mode développeur, puis charge le dossier `%LOCALAPPDATA%\ClaudeZone\extension`. Ouvre ensuite Chrome avec le raccourci « Chrome Claude Zone ».
+
+Le setup copie les fichiers dans `%LOCALAPPDATA%\ClaudeZone`. Relance-le pour mettre à jour.
 
 ## Utilisation
 Sur ta page (zoom 100 %), icône Claude Zone > **Choisir les 2 points**. Claude démarre au 2e point. L'icône affiche `…`, puis `OK` ou `!` : clique dessus pour lire le résultat, arrêter ou relancer.
 
 ## À savoir avant d'installer
 - **Claude clique et valide sans demander confirmation.** Il a pour instruction de s'arrêter avant un achat, un message, une suppression ou un mot de passe, mais ce n'est pas un blocage technique. Ne trace pas de rectangle sur une banque, un paiement ou une boîte mail.
-- **Le bandeau d'avertissement est masqué.** Les raccourcis créés lancent le navigateur avec `--silent-debugger-extension-api` : *aucune* extension n'affichera plus « a commencé à déboguer ce navigateur ». Pour garder cette protection, utilise l'icône habituelle du navigateur : Claude Zone marche aussi, avec le bandeau.
+- **Le bandeau d'avertissement est masqué.** Les raccourcis créés lancent le navigateur avec `--silent-debugger-extension-api` : *aucune* extension n'affichera plus « a commencé à déboguer ce navigateur ». Pour garder cette protection, utilise l'icône habituelle du navigateur : Claude Zone marche aussi, avec le bandeau, à condition d'avoir chargé l'extension à la main dans la page des extensions.
 - L'image de la zone est envoyée à Claude. Le reste de la page ne l'est pas.
 - Un serveur local (`127.0.0.1:8787`) démarre avec Windows, sans fenêtre. Il n'accepte que l'extension.
 
@@ -31,4 +35,7 @@ Sur ta page (zoom 100 %), icône Claude Zone > **Choisir les 2 points**. Claude 
 - Un vrai changement de page arrête Claude : vérifie la zone, puis clique sur Relancer.
 
 ## Désinstallation
-`desinstaller.cmd`, puis supprime l'extension dans le navigateur.
+`desinstaller.cmd` dans `%LOCALAPPDATA%\ClaudeZone`, puis supprime ce dossier (et l'extension dans Chrome).
+
+## Licence
+[MIT](LICENSE)
